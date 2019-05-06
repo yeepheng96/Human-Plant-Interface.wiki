@@ -13,3 +13,6 @@
 
 - If the plant is in bad state, it will reply the user its current problems only.
 - Else, the plant will have some fun chat with user.
+
+Reference:
+[My Weebly about Human-Plant Interface](https://human-plant-interface-system-for-kids.weebly.com/)
