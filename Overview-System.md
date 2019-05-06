@@ -15,4 +15,5 @@
 - Else, the plant will have some fun chat with user.
 
 Reference:
-[My Weebly about Human-Plant Interface](https://human-plant-interface-system-for-kids.weebly.com/)
+1. [My Weebly about Human-Plant Interface](https://human-plant-interface-system-for-kids.weebly.com/)
+2. [Youtube Video](https://youtu.be/x_vn7hxwh8A)
